@@ -101,13 +101,14 @@
 
       <div class="fields">
         <label>
-          Company Name
-          <input type="text" [(ngModel)]="user.company_name" [readonly]="!editMode">
-        </label>
-        <label>
           Workspace Code
           <input type="text" [(ngModel)]="user.org_slug" readonly class="locked-email-field">
         </label>
+        <label>
+          Company Name
+          <input type="text" [(ngModel)]="user.company_name" [readonly]="!editMode">
+        </label>
+
         <label>
           Phone Number
           <input type="text" [(ngModel)]="user.telephone" [readonly]="!editMode">
